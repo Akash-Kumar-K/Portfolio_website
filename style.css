@@ -1,0 +1,89 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    background-image: url(em32.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+   
+}
+h1{
+    font-size: 40px;
+    text-shadow: 2px 2px 2px wheat;
+    
+}
+header{
+    background-color: rgb(23, 185, 199);
+}
+.img{
+    width: 20%;
+    height: 20%;
+}
+img{
+    max-width: 100%;
+    height: auto;
+    border: 5px solid black;
+    border-radius: 50%;
+
+}
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 8%;
+    gap: 5%;
+}
+.about_me{
+    border: 2px solid black;
+    padding: 2% 2%;
+    border-radius: 10px
+}
+
+main>div>h3{
+    
+    font-size: 32px;
+    text-decoration: underline;
+}
+
+main>div>h4{
+    font-size: 24px;
+}
+main>div>p{
+    font-size: 20px;
+    font-weight: bold;
+    word-spacing: 2px;
+}
+.social_media>center>a{
+    text-decoration: none;
+    color: black;
+    font-size: 32px;
+    padding: 1rem 2rem;
+    
+}
+.social_media>center>a:hover{
+    background-color: burlywood;
+    border-radius: 10px;
+    
+}
+footer{
+    margin-top: 6%;
+}
+
+.social_media{
+    background-color: rgb(23, 185, 199);
+    padding: 1rem;
+}
+.copyright{
+    background-color: rgb(27, 150, 161);
+    padding: 1.5rem 0;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+@media  screen and (max-width:768px) {
+    main{
+        flex-direction: column;
+        margin-top: 2%;
+    }
+}
